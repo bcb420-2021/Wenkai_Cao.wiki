@@ -7,17 +7,16 @@ Sample Journal
 <!-- To position the table of contents at a particular position, include -->
 <!-- the __TOC__ "magic text" -->
 
-{{Vspace}}
 
 _TOC_
 
-{{Vspace}}
+
 
 <!-- BEGIN template for one entry -->
 == <my activity> ==
 
 ;Objective
-: text ...
+: text 
 
 <div class="time-estimate">
 Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
@@ -26,16 +25,15 @@ Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 20
 ===Progress===
 
 ;Activity 1
-: Notes ...
+: Notes 
 
 ;Activity 2
-: Notes ...
+: Notes 
 
 === Conclusion and outlook===
 
-Describe ...
+Describe 
 
-{{Vspace}}
 
 <!-- END of template for one entry -->
 
