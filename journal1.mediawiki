@@ -47,11 +47,13 @@ docker run -e PASSWORD=changeit --rm \
 
 * github wiki has different edit mode, use MediaWiki for this course instead of markdown.
 
-* docker is hard to set up but after learning the idea behind docker, docker has good potential for development and team project sharing. It may be also safer than run directly on local machine.
+* docker is hard to set up but after learning the idea behind docker, docker has good potential for development and team project sharing. It may be also safer than run directly on local machine. Also file need to store in local file pathway to avoid restart data lose. 
 
 ----
 
 <!-- Footnotes -->
 ==Notes and References==
 <references />
+1. https://bcb420-2021.github.io/R_basics/r-install.html#r_docker
 
+2. https://hub.docker.com/
