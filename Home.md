@@ -9,7 +9,7 @@ Sample Journal
 
 {{Vspace}}
 
-__TOC__
+_TOC_
 
 {{Vspace}}
 
