@@ -116,7 +116,7 @@ writeLines(mySIF, OUT)
 
 
 <!-- Category and Footer -->
-[[Category:BCH441-2020_Journal]]
+[[../journal]]
 
 ----
 
