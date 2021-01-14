@@ -13,6 +13,7 @@ I am a 4th year student in  BCB and major in pharmacology.
 
 This is:
 [[journal1]]
+[[journal2]]
 
 ----
 
