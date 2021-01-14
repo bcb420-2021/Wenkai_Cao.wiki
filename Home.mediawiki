@@ -108,7 +108,6 @@ writeLines(mySIF, OUT)
 *:Worked through an introductory tutorial from http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:Introduction_to_Cytoscape_3.1-part2 Noteworthy: nodes can be coloured by attribute values.
 *:Loaded my own SIF file with the File → Import → Network → File option. Explored various layout options and visualization styles. Manually added nodes and edges with the options one gets when ctrl-clicking on the canvas.
 
-{{Vspace}}
 
 === Conclusion and outlook===
 
@@ -116,15 +115,12 @@ writeLines(mySIF, OUT)
 * Analyzing and interpreting the network needs more thought. Need to explore ideas and tools for network analysis next - e.g. clustering tools, enrichment tools, motif discovery ...
 * Next: write some code to create attribute values for nodes, import the values, and have Cytoscape style the nodes accordingly.
 
-{{Vspace}}
-
 ----
 
 <!-- Footnotes -->
 ==Notes and References==
 <references />
 
-{{Vspace}}
 
 <!-- Category and Footer -->
 [[Category:BCH441-2019_Journal]]
