@@ -5,108 +5,49 @@
 
 __TOC__
 
-<!-- BEGIN template for one entry -->
-== my activity ==
-
-;Objective
-: text 
-
-<div class="time-estimate">
-Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
-</div>
-
-===Progress===
-
-;Activity 1
-: Notes 
-
-;Activity 2
-: Notes 
-
-=== Conclusion and outlook===
-
-Describe 
-
-
-<!-- END of template for one entry -->
-
 
 <!-- BEGIN sample entry -->
 
-== (Example Journal Entry) Explore Cytoscape ==
+== Journal 1  ==
 
 ;Objective
-: Write R code to generate a random network. Explore it with Cytoscape.
+: submit issue in the Student Wiki repo
+: Set up your Student Wiki Page in the repo that you get added to.
+: Start your course journal on your repo wiki.
+: Add links to your wiki and repo to the main Student Wiki page (Links to an external site.)
+: download and install docker (Links to an external site.)
+: create a new image and container from the bcb420 Dockerfile
+: Document your progress as a new entry in your journal
 
 <div class="time-estimate">
-Time estimated: 2 h; taken 4 h; date started: 2017-09-16; date completed: 2017-09-18
+Time estimated: 2 h; taken 4 h; date started: 2021-01-07; date completed: 2021-01-14
 </div>
 
 ===Progress===
 
-;R code for a random network.
-: Cytoscape can read networks in [http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats#SIF_format SIF format]. Wrote the following code to generate N random nodes with random interactions and write them to file.
+;student site
+: summitted issues and start go through the starting materials. added links into main Student wiki site.
 
-<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
-My R code below ...
-<div class="mw-collapsible-content">
+;docker
+: download the docker desktop app and allow using hyper-V. in windows powershell run the following command to install image for r studio:
 
-<source lang="R">
-N <- 15  # number of nodes
-nMin <- 1 # minimum number of edges
-nMax <- 5 # maximum number of edges
-OUT <- "myRandomSIF.txt"
-
-
-# Create N random strings from three uppercase characters
-# First make more than we need, because some might not be unique ...
-nodes <- character(2*N)
-
-set.seed(161803)
-for (i in 1:(2*N)) {
-  nodes[i] <- paste0(sample(LETTERS, 1),
-                     sample(LETTERS, 1),
-                     sample(LETTERS, 1))
-}
-set.seed(NULL)
-
-nodes <- unique(nodes) # throw away duplicates ...
-nodes <- nodes[1:N]    # ... and keep only N
-
-# Create SIF output
-mySIF <- character()
-
-set.seed(112358)
-for (myA in nodes) {  # for each node
-  for (i in 1:sample(nMin:nMax, 1)) { # for a random number of interactors ...
-    myB <- sample(nodes, 1)           # ... randomly choose interactor ...
-                                      # ... create record and apend to mySIF
-    mySIF <- c(mySIF, sprintf("%s\tpp\t%s", myA, myB)) # myA, "pp", myB
-                                                       # separated by tabs
-  }
-}
-set.seed(NULL)
-
-# write mySIF to file
-writeLines(mySIF, OUT)
+<source lang >
+docker run -e PASSWORD=changeit --rm \
+  -v ${PWD}:/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2021
 </source>
 
-</div>
-  </div>
 
-;Install Cytoscape
-: Straightforward installation of <b>Cytoscape 3.5.1</b> from http://www.cytoscape.org
+;start journal on github wiki
+: document the whole assignment process on github and try difference between MediaWiki and github wiki.
 
-;Visualize and explore options
-*:Worked through an introductory tutorial from http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:Introduction_to_Cytoscape_3.1-part2 Noteworthy: nodes can be coloured by attribute values.
-*:Loaded my own SIF file with the File → Import → Network → File option. Explored various layout options and visualization styles. Manually added nodes and edges with the options one gets when ctrl-clicking on the canvas.
 
 
 === Conclusion and outlook===
 
-* Creating layouts, applying styles, adding nodes and edges with Cytoscape seems straightforward and creates evocative images.
-* Analyzing and interpreting the network needs more thought. Need to explore ideas and tools for network analysis next - e.g. clustering tools, enrichment tools, motif discovery ...
-* Next: write some code to create attribute values for nodes, import the values, and have Cytoscape style the nodes accordingly.
+* github wiki has different edit mode, use MediaWiki for this course instead of markdown.
+
+* docker is hard to set up but after learning the idea behind docker, docker has good potential for development and team project sharing. It may be also safer than run directly on local machine.
 
 ----
 
