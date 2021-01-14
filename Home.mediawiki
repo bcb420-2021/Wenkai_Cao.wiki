@@ -8,30 +8,8 @@ __TOC__
 <!-- BEGIN template for one entry -->
 ===my profile===
 
-;Objective
-: text 
-<!-- 
-<div class="time-estimate">
-Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
-</div>
-
-===Progress===
-
-;Activity 1
-: Notes 
-
-;Activity 2
-: Notes 
-
-=== Conclusion and outlook===
-
-Describe 
-
-
-<!-- END of template for one entry -->
-
-
-<!-- Category and Footer -->
+Wenkai Cao
+I am a 4th year student in  BCB and major in pharmacology.
 
 This is:
 [[journal]]
