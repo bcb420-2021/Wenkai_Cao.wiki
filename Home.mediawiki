@@ -5,14 +5,12 @@
 
 __TOC__
 
-
-
 <!-- BEGIN template for one entry -->
-== <my activity> ==
+== my activity ==
 
 ;Objective
 : text 
-
+<!-- 
 <div class="time-estimate">
 Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
 </div>
@@ -118,10 +116,8 @@ writeLines(mySIF, OUT)
 
 
 <!-- Category and Footer -->
-[[Category:BCH441-2019_Journal]]
+[[Category:BCH441-2020_Journal]]
 
 ----
-
-{{CC-BY}}
 
 <!-- END -->
