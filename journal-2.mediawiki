@@ -9,7 +9,7 @@ __TOC__
 
 <!-- BEGIN sample entry -->
 
-== Journal 1  ==
+== Assignment 1 progress ==
 
 ;Objective
 : submit issue in the Student Wiki repo
