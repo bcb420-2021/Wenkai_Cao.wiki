@@ -32,7 +32,7 @@ Time estimated: 10 h; taken 13 h; date started: 2021-02-17; date completed: 2021
 : I wanted to learn more about brain, especially Alzheimer's disease, so I used GSE53890 as my dataset 
 
 ;Affyio, Affy, Limma and GEOquery
-: because Microarray is not covered during lecture, I searched online for the packages required for Microarray interpretation. As microarray is a bit old, there is not many tutorial about analysis. An website [http://rstudio-pubs-static.s3.amazonaws.com/14438_729bb8430be242fba106c8ae3968458f.html],bioconductor[http://www.bioconductor.org/packages/devel/workflows/vignettes/arrays/inst/doc/arrays.html][1],[2]
+: because Microarray is not covered during lecture, I searched online for the packages required for Microarray interpretation. As microarray is a bit old, there is not many tutorial about analysis.  [http://rstudio-pubs-static.s3.amazonaws.com/14438_729bb8430be242fba106c8ae3968458f.html An website],[http://www.bioconductor.org/packages/devel/workflows/vignettes/arrays/inst/doc/arrays.html bioconductor][1],[2]
 tutorial, lecturer's github feedback and biostars forum hinted me to use limma and Affyio package. At first, GEOquery::getGEOSuppFiles provide a tar file. After untarring, cel.gz file type is quite confusing to me. I searched online and understand that cel.gz is Affymetrix data provided by microarray machine and require Affyio or Affy to parse Affymetrix data files into human readable data.
 
 ;GEO2R
