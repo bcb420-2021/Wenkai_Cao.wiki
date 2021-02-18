@@ -38,10 +38,10 @@ tutorial, lecturer's github feedback and biostars forum hinted me to use limma a
 ;GEO2R
 : GEO2R can analysis the SOFT file on geo database. So I use it to compare what I get and what SOFT provide. By comparing two file, I believed I normalized the dataset. [3]
 
+The code below will normalize the dataset as SOFT provided but less phenotype data. Maybe I could parse in phenotype data or I just didnt have the phenotype data file. 
 <source lang >
-docker run -e PASSWORD=changeit --rm \
-  -v ${PWD}:/home/rstudio/projects -p 8787:8787 \
-  risserlin/bcb420-base-image:winter2021
+affy.data = ReadAffy(filenames = files)
+eset.mas5 = mas5(affy.data)
 </source>
 
 
