@@ -14,7 +14,7 @@ I am a 4th year student in  BCB and major in pharmacology.
 This is:
 [[journal 1]]
 [[journal 2]]
-
+[[course material notebook]]
 ----
 
 <!-- END -->
