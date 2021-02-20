@@ -16,12 +16,12 @@ __TOC__
 : Clean the data and map to HUGO symbols
 : Apply Normalization
 : Interpret, and document What are the control and test conditions of the dataset?
- Why is the dataset of interest to you?
-Were there expression values that were not unique for specific genes? How did you handle these?
-Were there expression values that could not be mapped to current HUGO symbols?
-How many outliers were removed?
-How did you handle replicates?
-What is the final coverage of your dataset?
+: Why is the dataset of interest to you?
+: Were there expression values that were not unique for specific genes? How did you handle these?
+: Were there expression values that could not be mapped to current HUGO symbols?
+: How many outliers were removed?
+: How did you handle replicates?
+: What is the final coverage of your dataset?
 <div class="time-estimate">
 Time estimated: 10 h; taken 13 h; date started: 2021-02-17; date completed: 2021-02-19
 </div>
