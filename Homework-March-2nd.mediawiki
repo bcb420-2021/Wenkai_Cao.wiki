@@ -37,10 +37,23 @@ Time estimated: 1 h; taken 1 h; date started: 2021-03-05; date completed: 2021-0
 
 === Conclusion and outlook===
 
-* github wiki has different edit mode, use MediaWiki for this course instead of markdown.
+* What sort of data is it? What sort of information does it offer us?
+It provides annotation datas for the gene from various databases such as ENSEMBL, ENTREZ and UNIPROT. It offers informations such as Disease, Functional_Categories, Gene_Ontology, General_Annotations and Literature.
 
-* docker is hard to set up but after learning the idea behind docker, docker has good potential for development and team project sharing. It may be also safer than run directly on local machine. Also file need to store in local file pathway to avoid restart data lose. 
+* When and where was it published? Was it published?
+It is published in 2007 at BMC Bioinformatics
 
+* Is this annotation set updated regularly or is it a static source?
+It is upodated regularly. 
+
+* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+https://david.ncifcrf.gov/knowledgebase_summary.jsp
+
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+It only provides links to other database and txt files for analysis results
+
+* What identifiers are associated with these annotations?
+identifiers such as affy_id, ENSEMBL_gene and more, are associated with the annotations. 
 ----
 
 <!-- Footnotes -->
