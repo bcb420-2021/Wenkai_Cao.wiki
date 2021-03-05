@@ -58,7 +58,9 @@ identifiers such as affy_id, ENSEMBL_gene and more, are associated with the anno
 
 <!-- Footnotes -->
 ==Notes and References==
+
 <references />
 1. https://david.ncifcrf.gov/knowledgebase_summary.jsp
+
 2. Sherman, B.T., Huang, D.W., Tan, Q. et al. DAVID Knowledgebase: a gene-centered database integrating heterogeneous gene annotation resources to facilitate high-throughput gene functional analysis. BMC Bioinformatics 8, 426 (2007). https://doi.org/10.1186/1471-2105-8-426
 
