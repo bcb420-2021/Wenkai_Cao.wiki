@@ -13,13 +13,12 @@ __TOC__
 ;Objective
 :Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
 :Record this annotation source in your journal and add it to the list of annotation sources below.
-:Find out the following information:
-1. What sort of data is it? What sort of information does it offer us?
-2. When and where was it published? Was it published?
-3. Is this annotation set updated regularly or is it a static source?
-4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-5. How is the data formatted and released? Does it exist in some sort of standard file format?
-6. What identifiers are associated with these annotations?
+: What sort of data is it? What sort of information does it offer us?
+: When and where was it published? Was it published?
+: Is this annotation set updated regularly or is it a static source?
+: Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+: How is the data formatted and released? Does it exist in some sort of standard file format?
+: What identifiers are associated with these annotations?
 
 <div class="time-estimate">
 Time estimated: 2 h; taken 4 h; date started: 2021-01-07; date completed: 2021-01-14
