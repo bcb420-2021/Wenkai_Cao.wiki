@@ -49,10 +49,10 @@ Is this annotation set updated regularly or is it a static source?
 Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 * https://david.ncifcrf.gov/knowledgebase_summary.jsp
 
- How is the data formatted and released? Does it exist in some sort of standard file format?
+How is the data formatted and released? Does it exist in some sort of standard file format?
 *It only provides links to other database and txt files for analysis results
 
- What identifiers are associated with these annotations?
+What identifiers are associated with these annotations?
 *identifiers such as affy_id, ENSEMBL_gene and more, are associated with the annotations. 
 ----
 
