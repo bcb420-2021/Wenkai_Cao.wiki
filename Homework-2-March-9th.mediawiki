@@ -34,35 +34,33 @@ Time estimated: 1 h; taken 1 h; date started: 2021-03-07; date completed: 2021-0
 go to following website https://biit.cs.ut.ee/gprofiler/gost. Enter the gene lists from github into the input box and turn the setting into GO biological process, Reactome and WikiPathways in data resource. Changed Significance threshold into BH FDR. https://biit.cs.ut.ee/gplink/l/8IM4YTAsSQ the above link is the query I used.
 === Conclusion and outlook===
 
-*What is the top term returned in each data source?
+What is the top term returned in each data source?
 
-GO:0006955 is the top term for GO biological process. REAC:R-HSA-168256 is the top term for Reactome and WP:WP2328 is the top term for WikiPathways. 
-
-
-*How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-
-there are 2326 genes in GO:0006955 term and 427 genes in my query.
-there are 2116 genes in REAC:R-HSA-168256 term, and  330 genes in my query. 
-there are 89 genes in WP:WP2328 term, and 272 genes in my query.
-
-*How many genes from our query are found in the above genesets?
-
-283 genes in query that are also in GO:0006955 term. 222 genes in query that are also in REAC:R-HSA-168256 term. 33 genes in query that are also in WP:WP2328 term.
+*GO:0006955 is the top term for GO biological process. REAC:R-HSA-168256 is the top term for Reactome and WP:WP2328 is the top term for WikiPathways. 
 
 
+How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
-*Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+*There are 2326 genes in GO:0006955 term and 427 genes in my query. There are 2116 genes in REAC:R-HSA-168256 term, and  330 genes in my query.  There are 89 genes in WP:WP2328 term, and 272 genes in my query.
 
-The result changed for go biological pathway and Reactome. For Reactome, the top term became REAC:R-HSA-198933. For GO, the top term became GO:0071346. 
+How many genes from our query are found in the above genesets?
+
+*283 genes in query that are also in GO:0006955 term. 222 genes in query that are also in REAC:R-HSA-168256 term. 33 genes in query that are also in WP:WP2328 term.
 
 
-*Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-The 4 subtypes are mesenchymal, immunoreactive, proliferative, and differentiated. I think this list represent immunoreactive because there are many terms related to immune system in the query. 
+*The result changed for go biological pathway and Reactome. For Reactome, the top term became REAC:R-HSA-198933. For GO, the top term became GO:0071346. 
 
-*Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 
-Yes, it is found annotated in the pathways for our query. it is associated with response to stimulus(GO:0050896), response to stress(GO:0006950) and cellular response to stimulus(GO:0051716) in g:profiler. 
+Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+*The 4 subtypes are mesenchymal, immunoreactive, proliferative, and differentiated. I think this list represent immunoreactive because there are many terms related to immune system in the query. 
+
+
+Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+
+*Yes, it is found annotated in the pathways for our query. it is associated with response to stimulus(GO:0050896), response to stress(GO:0006950) and cellular response to stimulus(GO:0051716) in g:profiler. 
 
 
 ----
