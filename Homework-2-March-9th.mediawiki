@@ -60,7 +60,9 @@ Which of the 4 ovarian cancer expression subtypes do you think this list represe
 
 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 
-*Yes, it is found annotated in the pathways for our query. it is associated with response to stimulus(GO:0050896), response to stress(GO:0006950) and cellular response to stimulus(GO:0051716) in g:profiler. 
+*Yes, it is found annotated in the pathways for our query. it is associated with response to stimulus(GO:0050896), response to stress(GO:0006950) and cellular response to stimulus(GO:0051716) in g:profiler. The associated pathways are dotted on the website which is easy to identify. 
+
+g::profiler is a nice integrated platform but the data is difficult to analysis online because the dataset is quite large and take a long time for browser to process.  
 
 
 ----
