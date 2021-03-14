@@ -13,8 +13,11 @@ I am a 4th year student in  BCB and major in pharmacology.
 
 This is: 
 [[journal 1]]
+
 [[journal 2]] Assignment 1
+
 [[journal 3]] Assignment 2
+
 [[course material notebook]]
 ----
 
