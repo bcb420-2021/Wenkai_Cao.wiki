@@ -19,6 +19,8 @@ This is:
 
 [[journal 3]] Assignment 2
 
+[[journal 4]] Assignment 3
+
 [[course material notebook]]
 ----
 
