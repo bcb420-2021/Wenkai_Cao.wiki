@@ -24,8 +24,7 @@ Time estimated: 10 h; taken 23 h; date started: 2021-03-30; date completed: 2021
 ;make rnk file for GSEA 
 : GSEA require protein symble rnk file otherwise there will be error so I have to reformat the data from A2 into protein symbel and saved as rnk.txt file  
 I used following codes to convert ensembl into protein symbel
-
-{
+<source lang >
 p<-rownames(eset)
 list1 = c()
 list2 = c()
@@ -46,20 +45,7 @@ writefile$NAMES <- list2
 writefile2 <- writefile[writefile$NAMES %in% NAMES_list, ]
 write.table(z3[!(is.na(z3$NAMES) | z3$NAMES==""), ],"./writefile2.rnk.txt",sep="\t",row.names=FALSE)
 z3[!(is.na(z3$NAMES) | z3$NAMES==""), ]
-}
 
-;Introduction
-: Review A1 commends and improve A1 figures notation.
-
-;Normalization in microarray data
-: I used mas5 to normalize the dataset but it is not that even in the box plot so I changed to affy.RMA normalization which produce a better box plot graph. I compare the new result with GEO2R results from soft file, I think I have a better normalization with RMA.
-
-;Differential Gene Expression
-: I read through Limma [1] user guide and apply DE on normalized dataset. I was struggling about the model groups. I thought groups may affect p-value but no real effect on p-value. volcano plot high light takes sometime to use ggplot2 to complete. 
-
-the code below is to highlight in ggplot
-<source lang >
-ggplot(topfit,aes(x = logFC, y=B)) + geom_point() + geom_point(data= topfit[0:30,],colour='red',aes(x = logFC, y=B), size =5)
 </source>
 
 ;Thresholded over-representation analysis
