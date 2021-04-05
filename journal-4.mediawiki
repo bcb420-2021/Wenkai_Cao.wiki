@@ -9,7 +9,7 @@ __TOC__
 
 <!-- BEGIN sample entry -->
 
-== Assignment 2 progress ==
+== Assignment 3 progress ==
 
 ;Objective
 :  
