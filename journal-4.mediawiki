@@ -23,6 +23,28 @@ Time estimated: 10 h; taken 23 h; date started: 2021-03-30; date completed: 2021
 ===Progress===
 ;make rnk file for GSEA 
 : GSEA require protein symble rnk file otherwise there will be error so I have to reformat the data from A2 into protein symbel and saved as rnk.txt file  
+I used following codes to convert ensembl into protein symbel
+p<-rownames(eset)
+list1 = c()
+list2 = c()
+for (p in c) {
+  list1 <- c(list1, stringr::str_split(p, " .")[[1]][length(stringr::str_split(p, " .")[[1]])])
+}
+for (p in list1) {
+  list2 <- c(list2, substr(p,0,gregexpr(pattern ='_',p)[[1]][length(gregexpr(pattern ='_',p)[[1]])]-1))
+}
+library("biomaRt")
+library("dplyr")
+mart <- useDataset("hsapiens_gene_ensembl", useMart("ensembl"))
+
+gene_IDs <- getBM(filters= "ensembl_gene_id", attributes= c("ensembl_gene_id","hgnc_symbol"),
+                  values = list2, mart= mart)
+NAMES_list <- gene_IDs$ensembl_gene_id
+writefile$NAMES <- list2
+writefile2 <- writefile[writefile$NAMES %in% NAMES_list, ]
+write.table(z3[!(is.na(z3$NAMES) | z3$NAMES==""), ],"./writefile2.rnk.txt",sep="\t",row.names=FALSE)
+z3[!(is.na(z3$NAMES) | z3$NAMES==""), ]
+
 
 ;Introduction
 : Review A1 commends and improve A1 figures notation.
