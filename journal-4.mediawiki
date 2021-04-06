@@ -48,8 +48,8 @@ z3[!(is.na(z3$NAMES) | z3$NAMES==""), ]
 
 </source>
 
-;Thresholded over-representation analysis
-I used g::profiler to analysis the dataset. I was first confuse why ribosome was present by g::profiler. I thought there may be some mistake in processing. After reading through the paper again and doing the interpterion, I was realized that the REST target was study instead of REST itself. I also noticed that TF is enriched by local python script and Chip-seq. 
+;post analysis
+I tried to use mt files from the web EnrichmentMap provided but becauce my database is relative to age, there is no drug relative to the pathway in the network. There is even no TFs and miRs from the EM database. I think no drug information is quite reasonable but the other two may be the database is too small. I tried to search throught MSigDB to find any useful miR associated with my pathway. Luckily, I found several of them and I chose the first one to do the post analysis.
 
 
 
@@ -60,6 +60,8 @@ I used g::profiler to analysis the dataset. I was first confuse why ribosome was
 * Enrichment map post analysis database can not download thorugh the app so I go to the website as Homework 2 to get gmt for disease however my network do not have overlap node with the drugbank gmt database. So I decided to analysis dark matter in my data.
 
 * reference 1 procedure is quite clear and can be used in this assignment for Enrichment map analysis.
+
+* I used most of my time in going through the procedure in the paper and analysis the network it generated.
 ----
 
 <!-- Footnotes -->
@@ -67,3 +69,5 @@ I used g::profiler to analysis the dataset. I was first confuse why ribosome was
 <references />
 
 1. Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
+
+2. Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, Scott L. Pomeroy, Todd R. Golub, Eric S. Lander, Jill P. Mesirov Proceedings of the National Academy of Sciences Oct 2005, 102 (43) 15545-15550; DOI: 10.1073/pnas.0506580102
